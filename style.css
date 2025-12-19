@@ -1,0 +1,567 @@
+/* Подключаем атмосферные шрифты */
+@import url('https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&family=Pirata+One&display=swap');
+
+:root {
+    --bg: #0d0d0f;
+    --paper: #1a1b1e;
+    --ink: #d1d1d1;
+    --accent: #3a5a6d;
+    --glow: rgba(58, 90, 109, 0.4);
+    --border-img: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+}
+
+body.light-theme {
+    --bg: #dcd7c9;
+    --paper: #f2ede0;
+    --ink: #3f3f3f;
+    --accent: #8c7851;
+    --glow: rgba(140, 120, 81, 0.2);
+}
+
+/* 1. ПОЛНАЯ ИНВЕРСИЯ И СТИЛЬ ПАЛАТ */
+body.pink-theme {
+    --bg: #ffffff; /* Белоснежный фон */
+    --paper: #fff0f5; 
+    --ink: #d44661; 
+    --accent: #ff007f;
+    --glow: rgba(255, 0, 127, 0.2);
+    --border-img: none;
+}
+
+/* 2. РАДИКАЛЬНАЯ ГЕОМЕТРИЯ КОНТЕЙНЕРА */
+body.pink-theme main {
+    max-width: 1200px;
+    background: white;
+    border: none;
+    /* Форма "зубчатой короны" сверху и снизу */
+    clip-path: polygon(0% 5%, 5% 0%, 10% 5%, 15% 0%, 20% 5%, 25% 0%, 30% 5%, 35% 0%, 40% 5%, 45% 0%, 50% 5%, 55% 0%, 60% 5%, 65% 0%, 70% 5%, 75% 0%, 80% 5%, 85% 0%, 90% 5%, 95% 0%, 100% 5%, 100% 95%, 95% 100%, 90% 95%, 85% 100%, 80% 95%, 75% 100%, 70% 95%, 65% 100%, 60% 95%, 55% 100%, 50% 95%, 45% 100%, 40% 95%, 35% 100%, 30% 95%, 25% 100%, 20% 95%, 15% 100%, 10% 95%, 5% 100%, 0% 95%);
+    box-shadow: 0 0 0 15px white, 0 0 0 20px var(--accent), 0 40px 100px rgba(0,0,0,0.1);
+    transform: translateY(-20px);
+    padding: 100px 50px;
+}
+
+/* 3. ШАПКА: ПАРЯЩИЙ БЛОК */
+body.pink-theme header {
+    background: white;
+    border: 2px solid var(--accent);
+    clip-path: none;
+    margin: 20px auto;
+    width: 90%;
+    border-radius: 0;
+    box-shadow: 10px 10px 0px var(--accent);
+}
+
+body.pink-theme .logo-container h1 {
+    -webkit-text-fill-color: var(--accent);
+    text-shadow: none;
+}
+
+/* 4. СЕКЦИИ: СТИЛЬ "ОСТРОВОВ" */
+body.pink-theme section {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #eee;
+    margin-bottom: 100px;
+    position: relative;
+    /* Эффект многослойности */
+    box-shadow: 15px 15px 0px -2px #fff, 15px 15px 0px var(--accent);
+}
+
+body.pink-theme section img {
+    width: 280px;
+    height: 400px;
+    filter: sepia(1) hue-rotate(300deg) brightness(1.1); /* Розовый фото-фильтр */
+    clip-path: polygon(0 15%, 100% 0, 100% 85%, 0 100%); /* Агрессивный скос */
+    border: none;
+    outline: 5px solid white;
+}
+
+body.pink-theme section:nth-of-type(even) img {
+    clip-path: polygon(0 0, 100% 15%, 100% 100%, 0 85%);
+}
+
+/* 5. КНОПКИ И ВВОД: МИНИМАЛИЗМ С ШИПАМИ */
+body.pink-theme button[type="submit"] {
+    background: white;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    clip-path: none;
+    position: relative;
+    overflow: hidden;
+}
+
+body.pink-theme button[type="submit"]::before {
+    content: "";
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: var(--accent);
+    transition: 0.4s;
+    z-index: -1;
+}
+
+body.pink-theme button[type="submit"]:hover {
+    color: white;
+}
+
+body.pink-theme button[type="submit"]:hover::before {
+    left: 0;
+}
+
+/* 6. ФОРМА: СТРОГАЯ ГЕОМЕТРИЯ */
+body.pink-theme #contact-form {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 20px solid var(--accent);
+    clip-path: none;
+}
+
+.lang-switch button {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--ink);
+    font-family: 'Pirata One', cursive;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lang-switch button:hover {
+    background: var(--accent);
+    color: white;
+    box-shadow: 0 0 10px var(--accent);
+}
+
+/* В розовой теме кнопка станет строгой */
+body.pink-theme .lang-switch button {
+    border-radius: 0;
+    box-shadow: 4px 4px 0px var(--accent);
+}
+
+/* Эффект появления текста при смене темы */
+[data-dark] {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Когда JS меняет тему, мы можем на мгновение "мигнуть" контентом для атмосферы */
+.theme-changing [data-dark] {
+    opacity: 0;
+    transform: translateY(5px);
+}
+
+/* Убираем виньетку тьмы, добавляем сияние */
+body.pink-theme::before {
+    background: radial-gradient(circle, transparent 20%, rgba(255,255,255,0.8) 100%);
+}
+
+/* 7. СПЕЦИФИЧЕСКИЕ УКРАШЕНИЯ */
+body.pink-theme main::before, body.pink-theme main::after {
+    content: "✧";
+    font-size: 50px;
+    color: var(--accent);
+    animation: rotateSparkle 4s infinite linear;
+}
+
+@keyframes rotateSparkle {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* 1. ОБЩИЙ СТИЛЬ "ГРЯЗНОЙ" БУМАГИ */
+body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Almendra', serif;
+    margin: 0;
+    overflow-x: hidden;
+    cursor: url('https://cur.cursors-4u.net/games/gam-4/gam375.cur'), auto; /* Кастомный курсор */
+}
+
+/* Эффект виньетки и шума */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, transparent 30%, rgba(0,0,0,0.7) 100%);
+    pointer-events: none;
+    z-index: 999;
+}
+
+/* 2. HEADER: РВАНЫЙ КРАЙ */
+header {
+    background: var(--paper);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid var(--accent);
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 80% 100%, 50% 90%, 20% 100%, 0 90%);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Ограничения для логотипа в шапке */
+.logo-container img {
+    max-width: 180px;    /* Максимальная ширина */
+    max-height: 60px;    /* Максимальная высота */
+    width: auto;         /* Сохранение пропорций */
+    height: auto;
+    object-fit: contain; /* Картинка не будет обрезаться */
+    filter: drop-shadow(0 0 5px var(--glow)); /* Тень в цвет темы */
+    transition: transform 0.3s ease;
+}
+
+/* Эффект при наведении на лого */
+.logo-container:hover img {
+    transform: scale(1.05);
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 600px) {
+    .logo-container img {
+        max-width: 120px;
+    }
+}
+
+.logo-container h1 {
+    font-family: 'Pirata One', cursive;
+    font-size: 2.5rem;
+    margin: 0;
+    letter-spacing: 4px;
+    color: var(--accent);
+    text-shadow: 2px 2px 0px #000;
+}
+
+/* Навигация */
+nav a {
+    font-family: 'Pirata One', cursive;
+    color: var(--ink);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.4rem;
+    padding: 5px 20px;
+    /* Скошенный параллелограмм */
+    clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: var(--accent);
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/* Кнопка в форме */
+button[type="submit"] {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    font-family: 'Pirata One', cursive;
+    font-size: 1.6rem;
+    padding: 12px 45px;
+    /* Агрессивный клин */
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 3. MAIN: ГЕОМЕТРИЯ ПУСТОТЫ */
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 60px;
+    background: var(--paper);
+    position: relative;
+    border: 2px solid var(--accent);
+    background-image: var(--border-img);
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.8);
+    
+    /* Добавляем ломаную форму */
+    clip-path: polygon(2% 0%, 98% 1%, 100% 4%, 99% 96%, 97% 100%, 3% 99%, 0% 97%, 1% 3%);
+}
+
+/* Углы рамки в стиле интерфейса игры */
+main::before, main::after {
+    content: "◈";
+    position: absolute;
+    font-size: 30px;
+    color: var(--accent);
+}
+main::before { top: 10px; left: 10px; }
+main::after { bottom: 10px; right: 10px; }
+
+/* 4. ЗАГОЛОВКИ И ТЕКСТ */
+h2 {
+    font-family: 'Pirata One', cursive;
+    font-size: 2.2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+article p {
+    font-size: 1.2rem;
+    text-align: justify;
+    line-height: 1.8;
+
+}
+
+/* 5. СЕКЦИИ С КАРТИНКАМИ (Асимметрия) */
+section {
+    display: flex;
+    gap: 40px;
+    margin: 60px 0;
+    align-items: center;
+}
+
+section:nth-of-type(even) { flex-direction: row-reverse; }
+
+.section-content { flex: 1; }
+
+section img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    filter: grayscale(1) contrast(1.2);
+    border: 3px solid var(--accent);
+    /* Форма ромбовидного кристалла */
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    transition: 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+section:hover img {
+    filter: grayscale(0);
+    /* Раскрывается в почти ровный квадрат при наведении */
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    transform: scale(1.05) rotate(0deg);
+}
+
+@keyframes spikeMove {
+    0% { right: -50px; }
+    100% { right: 100%; }
+}
+
+#knight-player {
+    top: 220px; /* Начальная позиция рыцаря */
+    transition: top 0.3s;
+}
+
+/* 6. ФОРМА: СТИЛЬ ТАБЛИЧКИ */
+#contact-form {
+    background: rgba(0,0,0,0.3);
+    padding: 40px;
+    border-radius: 0;
+    border-left: 5px solid var(--accent);
+}
+
+input, textarea {
+    width: 100%;
+    background: rgba(0,0,0,0.2);
+    border: none;
+    border-left: 3px solid var(--accent);
+    color: var(--ink);
+    font-family: 'Almendra', serif;
+    padding: 12px;
+    margin-bottom: 20px;
+    /* Небольшой скос снизу */
+    clip-path: polygon(0 0, 100% 0, 99% 100%, 0% 95%);
+}
+
+input:focus {
+    border-bottom-color: var(--accent);
+    outline: none;
+}
+
+button[type="submit"] {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    font-family: 'Pirata One', cursive;
+    font-size: 1.5rem;
+    padding: 10px 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 20px #fff;
+}
+
+/* 7. ТЕМЫ: МАГИЧЕСКИЕ ПЕЧАТИ (Вместо кнопки) */
+.theme-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Скрываем старую текстовую кнопку */
+.theme-btn { display: none; }
+
+/* Общие стили для кнопок-печатей */
+.theme-options button {
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    border: 2px solid var(--accent);
+    position: relative;
+    transform: rotate(45deg); /* Форма ромба */
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Цвета для каждой кнопки (более насыщенные) */
+.theme-options button[data-theme="dark"] { 
+    background: #0d0d0f; 
+    border-color: #3a5a6d; /* Цвет Бездны */
+}
+
+.theme-options button[data-theme="light"] { 
+    background: #fff5d6; 
+    border-color: #ffcc00; /* Золотой свет Сияния */
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+}
+
+.theme-options button[data-theme="pink"] { 
+    background: #ffffff; 
+    border-color: #ff007f; /* Яркий розовый Палат */
+}
+
+/* Эффект при наведении */
+.theme-options button:hover {
+    transform: rotate(135deg) scale(1.2);
+    border-color: #fff;
+    z-index: 10;
+}
+
+/* Стиль активной (выбранной) кнопки */
+.theme-options button.active {
+    transform: rotate(135deg) scale(1.1);
+    border: 3px solid #fff;
+    box-shadow: 0 0 20px var(--accent);
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@keyframes pulse {
+    0% { outline-offset: 2px; opacity: 0.8; }
+    50% { outline-offset: 6px; opacity: 1; }
+    100% { outline-offset: 2px; opacity: 0.8; }
+}
+
+/* Тултипы (подсказки при наведении) */
+.theme-options button::after {
+    content: attr(data-theme);
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-135deg); /* Компенсируем поворот кнопки */
+    font-family: 'Pirata One', cursive;
+    font-size: 0.8rem;
+    color: var(--accent);
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+    text-transform: uppercase;
+}
+
+.theme-options button:hover::after {
+    opacity: 1;
+    bottom: -25px;
+}
+
+/* 8. FOOTER */
+footer {
+    background: #000;
+    padding: 40px;
+    text-shadow: 0 0 5px var(--accent);
+    border-top: 5px solid var(--accent);
+}
+
+/* Анимация "Дрожания" для заголовков */
+@keyframes shake {
+    0% { transform: translate(0,0); }
+    25% { transform: translate(1px, 1px); }
+    50% { transform: translate(-1px, -1px); }
+    100% { transform: translate(0,0); }
+}
+
+h2:hover {
+    animation: shake 0.2s infinite;
+}
+
+/* === СТИЛИ МИНИ-ИГРЫ === */
+#mini-game-modal {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+#game-arena {
+    width: 600px;
+    height: 300px;
+    background: var(--paper);
+    border: 3px solid var(--accent);
+    position: relative;
+    overflow: hidden; /* Чтобы шип не вылетал за границы */
+}
+
+#floor {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 20px;
+    background: var(--accent);
+}
+
+#knight-player {
+    width: 40px;
+    height: 60px;
+    background: url('https://static.wikia.nocookie.net/hollowknight/images/d/de/Knight_Icon.png') no-repeat center/contain;
+    position: absolute;
+    left: 50px;
+    top: 220px; /* Позиция на полу */
+}
+
+#spike-obstacle {
+    width: 30px;
+    height: 40px;
+    background: #ff4444;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%); /* Форма шипа */
+    position: absolute;
+    bottom: 20px;
+    right: -50px;
+}
+
+#game-score {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: 'Pirata One', cursive;
+    font-size: 1.5rem;
+    color: var(--accent);
+}
+
+#exit-game {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--accent);
+    font-family: 'Almendra', serif;
+    cursor: pointer;
+}
+
+/* Анимация движения шипа */
+@keyframes spikeMove {
+    0% { left: 600px; }
+    100% { left: -50px; }
+}

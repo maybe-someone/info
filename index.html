@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hollow Knight — Халлоунест</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <header>
+        <div class="logo-container" id="game-trigger" title="Нажми на маску, чтобы начать игру">
+            <img src="https://i.yapx.ru/cXrIZ.png" alt="Hollow Knight Logo">
+            <h1 id="site-title">Hollow Knight</h1>
+        </div>
+
+        <div class="theme-dropdown">
+            <div class="theme-options">
+                <button data-theme="dark" title="Бездна"></button>
+                <button data-theme="light" title="Сияние"></button>
+                <button data-theme="pink" title="Сады"></button>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#lore" data-ru="Лор" data-en="Lore">Лор</a>
+            <a href="#bestiary" data-ru="Бестиарий" data-en="Bestiary">Бестиарий</a>
+            <a href="#map" data-ru="Карта" data-en="Map">Карта</a>
+            <a href="#mechanics" data-ru="Механики" data-en="Mechanics">Mechanics</a>
+        </nav>
+
+        <div class="lang-switch">
+            <button id="lang-btn">EN</button>
+        </div>
+    </header>
+
+<main id="main-content">
+    <article id="lore">
+        <h2 id="art1-title" 
+            data-dark-ru="Забытое королевство" data-dark-en="The Forgotten Kingdom"
+            data-light-ru="Сияющий Халлоунест" data-light-en="Radiant Hallownest"
+            data-pink-ru="Белоснежные Палаты" data-pink-en="White Palace">
+            Забытое королевство
+        </h2>
+        <p id="art1-text"
+            data-dark-ru="Халлоунест — это огромный подземный мир, полный опасностей и секретов." 
+            data-dark-en="Hallownest is a vast underground world full of mystery and danger."
+            data-light-ru="Королевство процветает под взором Лучезарности. Здесь нет места тьме." 
+            data-light-en="The kingdom flourishes under the Radiance's gaze. No place for darkness here."
+            data-pink-ru="Высшие существа оставили этот след. Вход только для достойных." 
+            data-pink-en="Higher beings, these words are for you alone. Entrance for the worthy only.">
+            Халлоунест — это огромный подземный мир...
+        </p>
+    </article>
+
+    <article id="mechanics">
+        <h2 id="art2-title"
+            data-dark-ru="Путь Пустоты" data-dark-en="Path of the Void"
+            data-light-ru="Вера в Свет" data-light-en="Faith in Light"
+            data-pink-ru="Печать Служения" data-pink-en="Seal of Service">
+            Путь Пустоты
+        </h2>
+        <p id="art2-text"
+            data-dark-ru="Вы играете за Рыцаря с гвоздем. Используйте Душу для лечения."
+            data-dark-en="You play as a Knight with a nail. Use Soul to focus and heal."
+            data-light-ru="Станьте частью единого разума. Сияние укажет путь."
+            data-light-en="Become part of the hive mind. The Radiance will show the way."
+            data-pink-ru="Соблюдайте протокол. Дворец требует абсолютной чистоты."
+            data-pink-en="Follow the protocol. The Palace demands absolute purity.">
+            Вы играете за маленького Рыцаря...
+        </p>
+    </article>
+
+    <section id="bestiary">
+        <div class="section-content">
+            <h2 id="sec1-title"
+                data-dark-ru="Страшные боссы" data-dark-en="Fearsome Bosses"
+                data-light-ru="Стражи Света" data-light-en="Guardians of Light"
+                data-pink-ru="Чистые Сосуды" data-pink-en="Pure Vessels">
+                Страшные боссы
+            </h2>
+            <p id="sec1-text"
+                data-dark-ru="Каждый босс требует тактики. От Хорнет до Ложного Рыцаря."
+                data-dark-en="Every boss requires a tactic. From Hornet to False Knight."
+                data-light-ru="Лучезарность сокрушит любого, кто закроет глаза перед ней."
+                data-light-en="The Radiance will crush anyone who dares to close their eyes."
+                data-pink-ru="Идеальные формы созданы для защиты священного места."
+                data-pink-en="Perfect forms are created to protect this sacred place.">
+                Каждый босс в игре требует своей тактики...
+            </p>
+        </div>
+        <img id="sec1-img" src="https://avatars.mds.yandex.net/i?id=514a8b9c39e9a80681e9d36425e5359cbbf70cf2-7662942-images-thumbs&n=13" 
+             data-dark-src="https://avatars.mds.yandex.net/i?id=514a8b9c39e9a80681e9d36425e5359cbbf70cf2-7662942-images-thumbs&n=13"
+             data-light-src="https://yandex-images.clstorage.net/ewZB56082/9bcf33stoDa/Tr2TXDpmrwlvKsM98dcTUBPDN3DGeGEyCvgRaawOmvCvcFh4KCgX1owttk-_TIuv71xEfBIwpG0ypTprKuTWnltsgE3ooPpePa8WP_EWU9dEk_M30Pl2dJpvB7m6GE0xb6mW5XS2jgkV82mE4IufOG_dlrrCIT73Nn4p9v4sgNOGPtnT_bDmAiAyjHD-GxvTCYD8vBD4trvH5k80rl6X7f5uFKjx-0SOGbRqQmaEk7dtWRnhDOjyuaBxrvP574Jci3HdVbu5bkOiuQN-_htXWIUDNrRV8TQxS2OHeWeaFOxyZRwpdTuDw9N3LceuABY3rR_S6oxlcrzoNK73vidMVY09Gtx1MKiBoXhHsPifER_GTfT2W7i2PEWtwvkqWZis_eaUZrA7DEnYfeIMJQRd9WrZHSwPJXh553MkdD1thJ1Ns1AZOjupRe56y3Q73VtcTgm8d9lysL2B5sR97FGbrbpg0CH298hGG_FhA66Bnb8kVBThxG95fq6z7roy5oxch7meEvp4L4WnMgHz-FoWHY1KcrmRcPI7iSEFNOdW0uB_pZ9m8PgPSJH9qMolDNV6KFqYIorl9Dlq_Wj-v-eO0UC7GlAwueVBYPII_vucXp6DyT9_nDs2tIaqgr8t116md-LQrnY8i4YVM6qKb4YR-yjXFaTI7TP6Z_Lu8vVuC57GuhcUNX-sDSj_yfZ7FVFWwUp0s1Ox9PuNpAK17lIb5bUqn6m8u0JMlzzkjO9Lm3Xg3t3lxWS1uCK76f12acwdjDpQnD9zqQvte4W38hqTHspD97AQdnxyCKuJu-VZ3CTwrpSuP_SER998YozjiZ_yLR4RLwestbGjdqE28qHFUYu-H1h-e6aMInWJNHZT0pxIyHy1Hjb0MkbrznlnnpujMWTS73e2x4hUu2YMqcVetqJRWmUFJzg5ZjAhuD_piB5HNVBROPgvwC77g_XwV9OUQct_dhy8tTlGqkc0Zg"
+             data-pink-src="https://avatars.mds.yandex.net/i?id=9964b10d5d875d6a78a471437fbb22ada38f28d5-12714867-images-thumbs&n=13">
+    </section>
+
+    <section id="map">
+        <div class="section-content">
+            <h2 id="sec2-title"
+                data-dark-ru="Карта мира" data-dark-en="World Map"
+                data-light-ru="Земли Сияния" data-light-en="Radiant Lands"
+                data-pink-ru="Границы Разума" data-pink-en="Mind Borders">
+                Карта мира
+            </h2>
+            <p id="sec2-text"
+                data-dark-ru="Мир нелинеен. Выбирайте дорогу: сады или стоки."
+                data-dark-en="The world is non-linear. Choose your path: gardens or sewers."
+                data-light-ru="Вся карта залита светом. Тьма отступила."
+                data-light-en="The whole map is bathed in light. Darkness has retreated."
+                data-pink-ru="Геометрия дворца безупречна. Каждый коридор ведет к цели."
+                data-pink-en="Palace geometry is flawless. Every corridor leads to the goal.">
+                Мир игры нелинеен...
+            </p>
+        </div>
+        <img id="sec2-img" src="https://yandex-images.clstorage.net/ewZB56082/9bcf33stoDa/Tr2TXDpmrwlvKsM98dcTUBPDN3DGeGEyCvgRaXnOD6XusA8t6usUQ0zsNRurWEtt7kjRPJPwcW1zcezr6yTVy5ssgE2roThd_e8WP_EWU9dEk_M30Pl2dJpvB7m6GE0xb6mW5XS2jgkV82mE4IufOG_dlrrCIT73Nn4p9v4sgNOGPtnT_bDmAiAyjHD-GxvTCYD8vBD4trvH5k80rl6X7f5uFKjx-0SOGbRqQmaEk7dtWRnhDOjyuaBxrvP574Jci3HdVbu5bkOiuQN-_htXWIUDNrRV8TQxS2OHeWeaFOxyZRwpdTuDw9N3LceuABY3rR_S6oxlcrzoNK73vidMVY09Gtx1MKiBoXhHsPifER_GTfT2W7i2PEWtwvkqWZis_eaUZrA7DEnYfeIMJQRd9WrZHSwPJXh553MkdD1thJ1Ns1AZOjupRe56y3Q73VtcTgm8d9lysL2B5sR97FGbrbpg0CH298hGG_FhA66Bnb8kVBThxG95fq6z7roy5oxch7meEvp4L4WnMgHz-FoWHY1KcrmRcPI7iSEFNOdW0uB_pZ9m8PgPSJH9qMolDNV6KFqYIorl9Dlq_Wj-v-eO0UC7GlAwueVBYPII_vucXp6DyT9_nDs2tIaqgr8t116md-LQrnY8i4YVM6qKb4YR-yjXFaTI7TP6Z_Lu8vVuC57GuhcUNX-sDSj_yfZ7FVFWwUp0s1Ox9PuNpAK17lIb5bUqn6m8u0JMlzzkjO9Lm3Xg3t3lxWS1uCK76f12acwdjDpQnD9zqQvte4W38hqTHspD97AQdnxyCKuJu-VZ3CTwrpSuP_SER998YozjiZ_yLR4RLwestbGjdqE28qHFUYu-H1h-e6aMInWJNHZT0pxIyHy1Hjb0MkbrznlnnpujMWTS73e2x4hUu2YMqcVetqJRWmUFJzg5ZjAhuD_piB5HNVBROPgvwC77g_XwV9OUQct_dhy8tTlGqkc0Zg" 
+             data-dark-src="https://yandex-images.clstorage.net/ewZB56082/9bcf33stoDa/Tr2TXDpmrwlvKsM98dcTUBPDN3DGeGEyCvgRaXnOD6XusA8t6usUQ0zsNRurWEtt7kjRPJPwcW1zcezr6yTVy5ssgE2roThd_e8WP_EWU9dEk_M30Pl2dJpvB7m6GE0xb6mW5XS2jgkV82mE4IufOG_dlrrCIT73Nn4p9v4sgNOGPtnT_bDmAiAyjHD-GxvTCYD8vBD4trvH5k80rl6X7f5uFKjx-0SOGbRqQmaEk7dtWRnhDOjyuaBxrvP574Jci3HdVbu5bkOiuQN-_htXWIUDNrRV8TQxS2OHeWeaFOxyZRwpdTuDw9N3LceuABY3rR_S6oxlcrzoNK73vidMVY09Gtx1MKiBoXhHsPifER_GTfT2W7i2PEWtwvkqWZis_eaUZrA7DEnYfeIMJQRd9WrZHSwPJXh553MkdD1thJ1Ns1AZOjupRe56y3Q73VtcTgm8d9lysL2B5sR97FGbrbpg0CH298hGG_FhA66Bnb8kVBThxG95fq6z7roy5oxch7meEvp4L4WnMgHz-FoWHY1KcrmRcPI7iSEFNOdW0uB_pZ9m8PgPSJH9qMolDNV6KFqYIorl9Dlq_Wj-v-eO0UC7GlAwueVBYPII_vucXp6DyT9_nDs2tIaqgr8t116md-LQrnY8i4YVM6qKb4YR-yjXFaTI7TP6Z_Lu8vVuC57GuhcUNX-sDSj_yfZ7FVFWwUp0s1Ox9PuNpAK17lIb5bUqn6m8u0JMlzzkjO9Lm3Xg3t3lxWS1uCK76f12acwdjDpQnD9zqQvte4W38hqTHspD97AQdnxyCKuJu-VZ3CTwrpSuP_SER998YozjiZ_yLR4RLwestbGjdqE28qHFUYu-H1h-e6aMInWJNHZT0pxIyHy1Hjb0MkbrznlnnpujMWTS73e2x4hUu2YMqcVetqJRWmUFJzg5ZjAhuD_piB5HNVBROPgvwC77g_XwV9OUQct_dhy8tTlGqkc0Zg"
+             data-light-src="https://yandex-images.clstorage.net/ewZB56082/9bcf33stoDa/Tr2TXDpmrwlvKsM98dcTUBPDN3DGeGEyCvgSqPnOznCupgw5KutXlMx5tQ4qDR_6rorRqRNyMKxyJXjq6jHWyw55gE3qIficPqzWP_EWU9dEk_M30Pl2dJpvB7m6GE0xb6mW5XS2jgkV82mE4IufOG_dlrrCIT73Nn4p9v4sgNOGPtnT_bDmAiAyjHD-GxvTCYD8vBD4trvH5k80rl6X7f5uFKjx-0SOGbRqQmaEk7dtWRnhDOjyuaBxrvP574Jci3HdVbu5bkOiuQN-_htXWIUDNrRV8TQxS2OHeWeaFOxyZRwpdTuDw9N3LceuABY3rR_S6oxlcrzoNK73vidMVY09Gtx1MKiBoXhHsPifER_GTfT2W7i2PEWtwvkqWZis_eaUZrA7DEnYfeIMJQRd9WrZHSwPJXh553MkdD1thJ1Ns1AZOjupRe56y3Q73VtcTgm8d9lysL2B5sR97FGbrbpg0CH298hGG_FhA66Bnb8kVBThxG95fq6z7roy5oxch7meEvp4L4WnMgHz-FoWHY1KcrmRcPI7iSEFNOdW0uB_pZ9m8PgPSJH9qMolDNV6KFqYIorl9Dlq_Wj-v-eO0UC7GlAwueVBYPII_vucXp6DyT9_nDs2tIaqgr8t116md-LQrnY8i4YVM6qKb4YR-yjXFaTI7TP6Z_Lu8vVuC57GuhcUNX-sDSj_yfZ7FVFWwUp0s1Ox9PuNpAK17lIb5bUqn6m8u0JMlzzkjO9Lm3Xg3t3lxWS1uCK76f12acwdjDpQnD9zqQvte4W38hqTHspD97AQdnxyCKuJu-VZ3CTwrpSuP_SER998YozjiZ_yLR4RLwestbGjdqE28qHFUYu-H1h-e6aMInWJNHZT0pxIyHy1Hjb0MkbrznlnnpujMWTS73e2x4hUu2YMqcVetqJRWmUFJzg5ZjAhuD_piB5HNVBROPgvwC77g_XwV9OUQct_dhy8tTlGqkc0Zg"
+             data-pink-src="https://avatars.mds.yandex.net/i?id=b2aa7a96c3b799821104c2d2ee3c0c5b2edd888a-10121887-images-thumbs&n=13">
+    </section>
+    <div id="feedback">
+        <h3 data-ru="Обратная связь" data-en="Contact Us">Обратная связь</h3>
+        <form id="contact-form">
+            <input type="text" name="name" data-placeholder-ru="Ваше имя" data-placeholder-en="Your Name" placeholder="Ваше имя" required>
+            <input type="email" name="email" data-placeholder-ru="Ваш Email" data-placeholder-en="Your Email" placeholder="Ваш Email" required>
+            <textarea name="message" data-placeholder-ru="Текст сообщения..." data-placeholder-en="Message text..." placeholder="Текст сообщения..." rows="4" required></textarea>
+            <button type="submit" id="submit-btn">Отправить в бездну</button>
+        </form>
+    </div>
+</main>
+
+
+
+    <footer>
+        <div class="footer-info">
+            <p data-ru="&copy; 2025 Hollow Knight — Фан-проект" 
+            data-en="&copy; 2025 Hollow Knight — Fan Project">
+            &copy; 2025 Hollow Knight — Фан-проект
+            </p>
+            <p data-ru="Ресурсы предоставлены Team Cherry" 
+            data-en="Resources provided by Team Cherry">
+            Ресурсы предоставлены Team Cherry
+            </p>
+            <p data-ru="Контактная информация: abyss-explorer@example.com" 
+            data-en="Contact Information: abyss-explorer@example.com">
+            Контактная информация: abyss-explorer@example.com
+            </p>
+        </div>
+    </footer>
+
+    <div id="mini-game-modal">
+        <div id="game-arena">
+            <div id="game-score">Очки: 0</div>
+            <div id="knight-player"></div>
+            <div id="spike-obstacle"></div>
+            <div id="floor"></div>
+            <button id="exit-game">Выход (Esc)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
